@@ -6,11 +6,13 @@ We have very precise rules over how our git commit messages can be formatted. Th
 
 Each commit message consists of a header, a body and a footer. The header has a special format that includes a type and a subject:
 
+```
 <type>: <subject>
 <BLANK LINE>
 <body>
 <BLANK LINE>
 <footer>
+```
 The header is mandatory. The subject of the header should not be longer than 50 characters
 
 Any line of the commit message cannot be longer 100 characters! This allows the message to be easier to read on GitHub as well as in various git tools.
@@ -18,10 +20,12 @@ Any line of the commit message cannot be longer 100 characters! This allows the 
 The footer should contain a closing reference to an issue if any.
 
 ## Samples:
-
-`docs: Update changelog to beta.5`
-`fix: Need to depend on latest rxjs and zone.js`
-
+```
+docs: Update changelog to beta.5
+```
+```
+fix: Need to depend on latest rxjs and zone.js
+```
 ## Type
 
 Must be one of the following:
